@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "region": "Coimbatore, Tamil Nadu, India",
+    "center": [11.0168, 76.9558],
+    "zoom": 12,
+    "updated": "2026-09-07",
+    "note": "status: live = publicly viewable feed. status: restricted = official camera (police / smart-city network) with NO public feed — coordinates are approximate; official geotagged positions and live access require permission from Coimbatore City Police / Coimbatore District Smart City Limited. To add an official or your own stream later, set source.kind to \"hls\" (m3u8 URL) or \"mpegts\" (raw .ts URL) — the player already supports both."
+  },
+  "cameras": [
+    {
+      "id": "CBE-PUB-001",
+      "name": "Avinashi Road AI Traffic Cam (Onwords)",
+      "type": "public",
+      "status": "live",
+      "lat": 10.9895,
+      "lng": 76.9775,
+      "location": "Anna Silai stretch, Avinashi Road (NH 44), Coimbatore",
+      "source": {
+        "kind": "youtube",
+        "value": "bYO-E3aSS4c",
+        "fallback": "https://www.youtube.com/@OnwordsSmartSolutions/live"
+      },
+      "note": "Public live stream by Onwords Smart Solutions with AI vehicle counting. Rush-hour stats: https://www.onwords.in/cbe-trafic"
+    },
+    {
+      "id": "CBE-PUB-002",
+      "name": "Coimbatore City Webcam",
+      "type": "public",
+      "status": "live",
+      "lat": 10.9925,
+      "lng": 76.9614,
+      "location": "City centre, Coimbatore (site-published GPS 10.9925, 76.9614)",
+      "source": {
+        "kind": "url",
+        "value": "https://city-webcams.com/india/coimbatore",
+        "fallback": "https://city-webcams.com/india/coimbatore"
+      },
+      "note": "Third-party city webcam (city-webcams.com). Their terms require permission for re-broadcast, so it opens in a new tab instead of being embedded. Service availability depends on the third party."
+    },
+    {
+      "id": "CBE-PO-101",
+      "name": "Speed Camera — Avinashi Road @ Anna Silai",
+      "type": "police",
+      "status": "restricted",
+      "lat": 10.988,
+      "lng": 76.976,
+      "location": "Anna Silai, Avinashi Road, Coimbatore (speed > 40 km/h e-challan)",
+      "source": { "kind": "none", "value": "" },
+      "note": "City Police speed detection camera (inaugurated Jul 2023). Feed goes to traffic police control room only."
+    },
+    {
+      "id": "CBE-PO-102",
+      "name": "Speed Camera — Saravanampatti, Sathyamangalam Road",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.033,
+      "lng": 76.917,
+      "location": "Saravanampatti, Sathyamangalam Road, Coimbatore",
+      "source": { "kind": "none", "value": "" },
+      "note": "City Police speed detection camera. Control-room feed only."
+    },
+    {
+      "id": "CBE-PO-103",
+      "name": "Speed Camera — Kuniyamuthur, Palakkad Road",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.075,
+      "lng": 77.01,
+      "location": "Kuniyamuthur, Palakkad Road, Coimbatore",
+      "source": { "kind": "none", "value": "" },
+      "note": "City Police speed detection camera. Control-room feed only."
+    },
+    {
+      "id": "CBE-PO-201",
+      "name": "Gandhipuram Surveillance Network (200 cams)",
+      "type": "police",
+      "status": "restricted",
+      "lat": 10.997,
+      "lng": 76.953,
+      "location": "Gandhipuram — Nanjappa Rd, GP Signal, Bharathiar Rd, Avarampalayam Rd, VKK Menon Rd, 100 Feet Rd. Control room: Thiruvalluvar Bus Stand",
+      "source": { "kind": "none", "value": "" },
+      "note": "200-camera network incl. 20 HD ANPR + 2 face-recognition cameras. Control-room feed only."
+    },
+    {
+      "id": "CBE-PO-202",
+      "name": "Traffic/ANPR Cam Cluster — Avinashi Road",
+      "type": "police",
+      "status": "restricted",
+      "lat": 10.995,
+      "lng": 76.965,
+      "location": "Avinashi Road, Coimbatore (part of 164 traffic cams linked to Vahan)",
+      "source": { "kind": "none", "value": "" },
+      "note": "One of 164 traffic cameras (ANPR at 20 major junctions) linked to the national vehicle registry (Vahan). Representative location on the corridor."
+    },
+    {
+      "id": "CBE-PO-203",
+      "name": "Traffic/ANPR Cam Cluster — Trichy Road",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.005,
+      "lng": 77.015,
+      "location": "Trichy Road, Coimbatore (part of 164 traffic cams linked to Vahan)",
+      "source": { "kind": "none", "value": "" },
+      "note": "Representative location on the Trichy Road corridor of the 164-camera traffic network."
+    },
+    {
+      "id": "CBE-PO-204",
+      "name": "Traffic/ANPR Cam Cluster — Mettupalayam Road",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.045,
+      "lng": 76.93,
+      "location": "Mettupalayam Road, Coimbatore (part of 164 traffic cams linked to Vahan)",
+      "source": { "kind": "none", "value": "" },
+      "note": "Representative location on the Mettupalayam Road corridor of the 164-camera traffic network."
+    },
+    {
+      "id": "CBE-PO-205",
+      "name": "Traffic/ANPR Cam Cluster — Palakkad Road",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.06,
+      "lng": 77.0,
+      "location": "Palakkad Road, Coimbatore (part of 164 traffic cams linked to Vahan)",
+      "source": { "kind": "none", "value": "" },
+      "note": "Representative location on the Palakkad Road corridor of the 164-camera traffic network."
+    },
+    {
+      "id": "CBE-PO-206",
+      "name": "Traffic/ANPR Cam Cluster — Sathyamangalam Road",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.028,
+      "lng": 76.922,
+      "location": "Sathyamangalam Road, Coimbatore (part of 164 traffic cams linked to Vahan)",
+      "source": { "kind": "none", "value": "" },
+      "note": "Representative location on the Sathyamangalam Road corridor of the 164-camera traffic network."
+    },
+    {
+      "id": "CBE-PO-301",
+      "name": "Sulur Highway Junction CCTV (500 cams / 100 locations)",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.257,
+      "lng": 77.013,
+      "location": "Sulur — NH & SH junctions (Coimbatore-Avinashi, Salem-Cochin, Coimbatore-Tiruchi, Chettipalayam-Palladam). Control room: Sulur Police Station",
+      "source": { "kind": "none", "value": "" },
+      "note": "500 CCTV cameras at 100 highway junctions, fibre-linked to Sulur PS video wall. Control-room feed only."
+    },
+    {
+      "id": "CBE-PO-302",
+      "name": "CMCH Campus CCTV (40 cams)",
+      "type": "police",
+      "status": "restricted",
+      "lat": 11.0445,
+      "lng": 76.9735,
+      "location": "Coimbatore Medical College & Hospital (CMCH) campus, Avinashi Road",
+      "source": { "kind": "none", "value": "" },
+      "note": "40 campus cameras pending connection to the city police modern control room. No public feed."
+    }
+  ]
+}
